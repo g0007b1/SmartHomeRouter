@@ -56,7 +56,7 @@ pending; **blocked** = external prerequisite; **pending** = not done.
 
 ## Evidence set
 
-- Three current views in both `screenshots/final/light/` and `screenshots/final/dark/` (`overview.png`, `rooms.png`, `simple-user.png`); bulk captures removed from git/disk by request.
+- Four current views in both `screenshots/final/light/` and `screenshots/final/dark/` (`overview.png`, `rooms.png`, `simple-user.png`, `automation-editor.png`); bulk captures removed from git/disk by request.
 - 33 axe checks, 0 violations.
 - 23/23 automated regression checks.
 - 33 mock scenarios.
