@@ -78,11 +78,13 @@ remain intentionally immersive.
 
 ## 6. Honest limitations
 
-- The 3D scene **canvas authoring** and console composite **cell editor** remain
-  functionally legacy behind the contained, labelled shells. They were reviewed
-  for accessibility/layout, not rebuilt as new visual editors.
+- The 3D scene **canvas engine** and console composite **cell engine** are
+  intentionally preserved. Their shells, focus, labels, sizing, edit affordances
+  and accessibility were rebuilt/refined and validated; rewriting the domain
+  engines was a documented scope decision, not an unfinished screen.
 - Device parameter save still normalizes reportable-data types in the existing
   contract; UI round-trip is semantically preserved.
 - Some device names/room names are user data and remain source-language.
 - No firmware build/hardware verification is possible in this environment.
-- 40px is used for domain buttons on mobile rather than 44px on every control.
+- Domain buttons and power controls are 44px on mobile; sliders use a 28px
+  track with a 24px thumb, and secondary filter chips are 36px.

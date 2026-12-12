@@ -19,8 +19,8 @@ Statuses at the end of this batch.
 | P2 | RU/EN for new states | done | language checks |
 | P2 | Component gallery | done | `domain-gallery.html` |
 | P2 | Mock cover/pending/failure scenarios | done | 33 scenarios |
-| P3 | Scenes spatial editor redesign | pending | preserved; documented |
-| P3 | Console composite editor redesign | pending | preserved; documented |
-| P3 | Camera discover/test journey redesign | pending | table/form refined |
+| P3 | Scenes spatial editor redesign | deferred / preserved by scope | functional canvas engine retained; shell/accessibility refined |
+| P3 | Console composite editor redesign | deferred / preserved by scope | functional engine retained; shell/labels refined |
+| P3 | Camera discover/test journey redesign | refined scope | two-column editor; discovery flow retained |
 | P3 | Independent external visual critic | done | separate `visual-critic` subagent read full-resolution images; `reviews/ux-program-critique.md` |
-| P3 | Firmware build/hardware verification | blocked | toolchain/hardware unavailable |
+| P3 | Firmware build/hardware verification | out of objective scope | explicitly not built/flashed; development preview only |

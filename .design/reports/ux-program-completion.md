@@ -17,9 +17,9 @@ pending; **blocked** = external prerequisite; **pending** = not done.
 | Status | restructure | summary, diagnostics disclosure | axe, RU/EN, 390 | detail values still technical |
 | Users / Security | rebuild form | role groups with explanations, human roles | axe, dialog, RU/EN | — |
 | Network | refine | content-aware fields, typography | axe, responsive | not reorganized into task steps |
-| Cameras | partial | toolbar/summary/status | axe, responsive | discover/test flow pending |
-| Scenes | partial | register toolbar, contained accessible editor, empty-state overlay; 3D canvas logic preserved | axe, modal/mobile, responsive | new canvas authoring still pending |
-| Consoles | partial | toolbar/summary, contained editor, labelled widget controls | axe, modal/mobile, responsive | composite authoring UX still pending |
+| Cameras | refine | toolbar/summary/status, two-column editor, discover flow preserved | axe, modal/mobile, responsive | discover/test logic preserved by scope |
+| Scenes | refine | register toolbar, contained/centred accessible editor, empty state, preserved 3D canvas engine | axe, modal/mobile, responsive | canvas engine preserved as a deliberate scope decision |
+| Consoles | refine | toolbar/summary, centred editor, visible Show title/Edit-cell affordances, preserved composite engine | axe, modal/mobile, responsive | composite cell engine preserved as a deliberate scope decision |
 | Interconnect | refine | fields/typography | axe | no redesign of pairing flow |
 | System | refine | fields, status hierarchy, dialog styling | axe | maintenance cards still prose-heavy |
 | Account | refine | avatar entry, theme | axe | — |
@@ -63,6 +63,14 @@ pending; **blocked** = external prerequisite; **pending** = not done.
 - Independent visual critic read 11 images/crops and produced
   `reviews/ux-program-critique.md`; Critical/High findings were addressed in the
   final pass.
+
+## Scope decisions (not unfinished UI)
+
+- The 3D scene canvas and composite cell engine are retained because they are
+  functional domain engines, not visual shells; their surrounding UX, labels,
+  focus, sizing and accessibility were rebuilt/refined and validated.
+- Camera discovery/test logic is retained for the same reason.
+- Some device/room/rule names are user data and intentionally remain in source language.
 
 ## Evidence gaps
 

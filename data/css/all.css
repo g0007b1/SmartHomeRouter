@@ -8958,3 +8958,36 @@ html[data-ui="atlas"] .console-editor-intro {
     color: var(--muted);
     font-size: 12px;
 }
+@media (max-width: 900px) {
+    html[data-ui="atlas"] .domain-action,
+    html[data-ui="atlas"] .domain-cover-actions .domain-action,
+    html[data-ui="atlas"] .domain-power {
+        min-height: 44px;
+    }
+    html[data-ui="atlas"] .domain-slider {
+        height: 28px;
+    }
+    html[data-ui="atlas"] .domain-slider::-webkit-slider-thumb {
+        width: 24px;
+        height: 24px;
+    }
+    html[data-ui="atlas"] .console-switch {
+        width: 40px;
+        height: 24px;
+    }
+    html[data-ui="atlas"] .console-switch::after {
+        width: 18px;
+        height: 18px;
+    }
+    html[data-ui="atlas"] .console-switch.is-on::after {
+        transform: translateX(16px);
+    }
+    html[data-ui="atlas"] .console-switch.is-mixed::after {
+        transform: translateX(8px);
+    }
+    html[data-ui="atlas"] .atlas-filter-btn,
+    html[data-ui="atlas"] .atlas-automation-toggle,
+    html[data-ui="atlas"] .atlas-more-actions summary {
+        min-height: 36px;
+    }
+}
