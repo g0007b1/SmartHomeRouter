@@ -16,9 +16,10 @@ unresolved `[object Object]`/`undefined`/`NaN%`, 0 unexpected overlays.**
 Three role scenarios intentionally open `/user.html`; the sweep recognises them
 as user pages and still verifies their user-route overflow.
 Evidence: `reports/scenario-sweep-final.json`. The PR deliberately keeps only
-three current visual references in `screenshots/final/light/` and `screenshots/final/dark/` (`overview.png`,
-`rooms.png`, `simple-user.png`); the bulk screenshot sets were removed from git
-and disk by request.
+four current views in each of `screenshots/final/light/` and
+`screenshots/final/dark/` (`overview.png`, `rooms.png`, `simple-user.png`,
+`automation-editor.png`); the bulk screenshot sets were removed from git and
+disk by request.
 
 Scenarios include: default, empty, first-run, sparse, dense, content-stress,
 loading, loading-devices, server error, partial failure, expired session,
