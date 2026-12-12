@@ -5,7 +5,7 @@ Statuses at the end of this batch.
 | Priority | Item | Status | Evidence |
 |---|---|---|---|
 | P0 | Remove rejected navigation accent | done | `ux-regression.json`, computed `box-shadow:none` |
-| P0 | Rebuild simplified dashboard around room intent | done | `screenshots/final/simple-user.png` |
+| P0 | Rebuild simplified dashboard around room intent | done | `screenshots/final/light/simple-user.png` and `screenshots/final/dark/simple-user.png` |
 | P0 | Replace arc cover gauges with position controls | done | domain gallery; cover scenario 43/67 |
 | P0 | Offline status must not claim current state | done | Devices offline filter + last seen |
 | P1 | Device find/filter + semantic register | done | search/filter toolbar |

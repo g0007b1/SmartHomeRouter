@@ -2,7 +2,7 @@
 
 Date: 2026-12-12. Host: 5.0.138 working tree. Mock seed 42. **No build or flash.**
 
-Visual references: three current images in `.design/screenshots/final/` (`overview.png`, `rooms.png`, `simple-user.png`). Bulk capture sets were removed from git and disk by request; the JSON evidence reports remain.
+Visual references: three current views in each of `.design/screenshots/final/light/` and `.design/screenshots/final/dark/` (`overview.png`, `rooms.png`, `simple-user.png`). Bulk capture sets were removed from git and disk by request; the JSON evidence reports remain.
 
 ## Functional journeys exercised
 
