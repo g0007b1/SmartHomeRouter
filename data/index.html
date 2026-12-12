@@ -28051,7 +28051,13 @@
     if(image){ image.addEventListener('error',function(){ image.hidden=true; }); image.addEventListener('load',function(){ image.hidden=false; }); }
     var consoleDialog=document.getElementById('consoleEditDialog');
     if(consoleDialog){
+      if(!consoleDialog.querySelector('.console-editor-intro') && consoleDialog.querySelector('.upload-title')){
+        var intro=document.createElement('p');intro.className='console-editor-intro';
+        intro.textContent='Compose room panels. Drag widgets to reorder; click a cell to edit its binding.';
+        consoleDialog.querySelector('.upload-title').insertAdjacentElement('afterend',intro);
+      }
       consoleDialog.querySelectorAll('.console-widget-title-input').forEach(function(input,index){
+        if(!input.placeholder) input.placeholder='Widget title';
         if(!input.getAttribute('aria-label')) input.setAttribute('aria-label','Widget title '+(index+1));
       });
       consoleDialog.querySelectorAll('.console-widget-show-title-cb').forEach(function(input,index){
@@ -28062,6 +28068,9 @@
       });
       consoleDialog.querySelectorAll('.console-widget-fullwidth-cb').forEach(function(input,index){
         if(!input.getAttribute('aria-label')) input.setAttribute('aria-label','Full width '+(index+1));
+      });
+      consoleDialog.querySelectorAll('.console-device-row.is-edit').forEach(function(row){
+        if(!row.getAttribute('title')) row.setAttribute('title','Edit cell binding');
       });
       consoleDialog.querySelectorAll('input[type=checkbox]:not([aria-label])').forEach(function(input){
         var label=input.closest('label, .field-check');

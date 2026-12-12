@@ -8901,3 +8901,60 @@ html[data-ui="atlas"] #sceneGeometryDialog .dialog-panel,
 html[data-ui="atlas"] #sceneZonesDialog .dialog-panel {
     overflow-x: hidden;
 }
+/* Console/scene/automation workspaces: centered and readable */
+html[data-ui="atlas"] #consoleEditDialog.console-edit-overlay,
+html[data-ui="atlas"] #automationEditDialog.console-edit-overlay,
+html[data-ui="atlas"] #sceneEditDialog.console-edit-overlay,
+html[data-ui="atlas"] #sceneGeometryDialog.console-edit-overlay {
+    align-items: center;
+    justify-content: center;
+}
+html[data-ui="atlas"] #consoleEditDialog .console-widget-show-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 6px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    cursor: pointer;
+}
+html[data-ui="atlas"] #consoleEditDialog .console-widget-show-title::after {
+    content: "Show title";
+    font-size: 10.5px;
+    color: var(--muted);
+}
+html[data-ui="atlas"] #consoleEditDialog .console-widget-title-input {
+    min-width: 220px;
+}
+html[data-ui="atlas"] #consoleEditDialog .console-device-row.is-edit {
+    display: grid;
+    grid-template-columns: 16px minmax(0, 1fr) auto auto;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 9px;
+    margin: 5px 0;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 7px;
+    cursor: pointer;
+}
+html[data-ui="atlas"] #consoleEditDialog .console-device-row.is-edit:hover {
+    border-color: var(--accent);
+}
+html[data-ui="atlas"] #consoleEditDialog .console-device-row.is-edit::after {
+    content: "Edit";
+    color: var(--muted);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+}
+html[data-ui="atlas"] #consoleEditDialog .console-device-row.is-edit .console-device-row-controls {
+    opacity: .55;
+}
+html[data-ui="atlas"] .console-editor-intro {
+    margin: -2px 0 10px;
+    color: var(--muted);
+    font-size: 12px;
+}
