@@ -15,8 +15,10 @@ Result: **33/33 scenarios passed; 0 page errors, 0 horizontal overflow, 0
 unresolved `[object Object]`/`undefined`/`NaN%`, 0 unexpected overlays.**
 Three role scenarios intentionally open `/user.html`; the sweep recognises them
 as user pages and still verifies their user-route overflow.
-Evidence: `reports/scenario-sweep-final.json`; **33 final captures** in
-`screenshots/scenario-sweep-final/` plus the focused UX evidence set.
+Evidence: `reports/scenario-sweep-final.json`. The PR deliberately keeps only
+three current visual references in `screenshots/final/` (`overview.png`,
+`rooms.png`, `simple-user.png`); the bulk screenshot sets were removed from git
+and disk by request.
 
 Scenarios include: default, empty, first-run, sparse, dense, content-stress,
 loading, loading-devices, server error, partial failure, expired session,

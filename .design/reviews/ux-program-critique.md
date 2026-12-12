@@ -36,5 +36,5 @@ app-wide redesign for this evidence set.
 
 The review correctly notes missing 1920/768/dark/EN coverage in the *curated*
 montage and absent Scenes/Consoles/deep editor evidence. The program captures
-additional full-resolution screens (`screenshots/ux-program/`), but Scenes and
+additional full-resolution screens during review, but Scenes and
 Consoles editors remain partial, so the completion matrix does not claim them.

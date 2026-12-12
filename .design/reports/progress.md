@@ -12,7 +12,7 @@
 | 7 Design concepts | done, **Atlas approved** | 3 concepts refined twice, 5 screens each, 5 viewports, shared foundation, components, gallery, comparison, 116 captures, 34 axe checks / 0 violations. Owner selected Atlas. | `prototypes/{hearth,atlas,daylight}`, `screenshots/round3*`, `shared/*`, `reviews/round3-*`, `reports/round3-gate-package.md` |
 | 8 Design system | done | Atlas production tokens, shell, register, mobile and form layer; local MDI subset; no external CDN | `data/css/all.css`, `reports/production-migration.md` |
 | 9 Implementation | done, mock-verified | Atlas operator + simple-user migration; RU/EN switcher and runtime; host 5.0.137; 24 captures, 21 axe checks / 0 violations, mock 16/16 | `data/index.html`, `data/user.html`, `data/css/all.css`, `include/Defines.h`, `reports/production-*.json` |
-| 10 Feedback loop | **in progress / UX program batch 1** | domain controls, status hierarchy, automation rule editor, registers, permission groups, mock scenarios, 27 axe checks 0, 23/23 regression; Scenes/Consoles editors and hardware remain | `reports/ux-program-completion.md`, `ux-program-validation.md`, `screenshots/ux-program/` |
+| 10 Feedback loop / final QA | **validated** | 33 scenarios × 13 sections 0 failures; 33 axe checks 0; 23/23 regression; role routing, modals and simple-user matrix validated; only documented engine-preservation and hardware limits remain | `reports/final-qa.md`, `scenario-sweep-final.json`, `screenshots/final/` |
 | 11 Final audit | not started | — | — |
 
 ## Current gate

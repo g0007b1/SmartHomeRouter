@@ -56,7 +56,7 @@ pending; **blocked** = external prerequisite; **pending** = not done.
 
 ## Evidence set
 
-- 43 full-resolution focused captures in `screenshots/ux-program/` plus 33 final scenario captures.
+- Three current visual references in `screenshots/final/` (`overview.png`, `rooms.png`, `simple-user.png`); bulk captures removed from git/disk by request.
 - 33 axe checks, 0 violations.
 - 23/23 automated regression checks.
 - 33 mock scenarios.

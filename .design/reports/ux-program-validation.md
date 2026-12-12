@@ -2,7 +2,7 @@
 
 Date: 2026-12-12. Host: 5.0.138 working tree. Mock seed 42. **No build or flash.**
 
-Evidence set: **43 full-resolution captures** in `.design/screenshots/ux-program/` and **33 final scenario captures** in `.design/screenshots/scenario-sweep-final/` across 1920/1440/1280/834/390, EN/RU, light/dark, empty/error/loading/permission/command-failure and intermediate-cover states.
+Visual references: three current images in `.design/screenshots/final/` (`overview.png`, `rooms.png`, `simple-user.png`). Bulk capture sets were removed from git and disk by request; the JSON evidence reports remain.
 
 ## Functional journeys exercised
 
